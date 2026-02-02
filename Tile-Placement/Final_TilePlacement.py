@@ -4,13 +4,6 @@ Tile Placement solver.
 This script reads a landscape grid, tile inventory, and target color counts from an input file,
 then uses backtracking to place tiles on the landscape (turning covered cells into 0) until the
 remaining counts of each color match the target.
-
-Compared to the original version, this file:
-  - fixes shallow-copy bugs that accidentally mutated previous states
-  - removes unused/incorrect AC3 scaffolding
-  - removes the NumPy dependency
-  - adds a small CLI (`--input`, `--tile-dim`) and better validation
-  - avoids an infinite recursion edge-case by iterating with a bounded location index
 """
 
 from __future__ import annotations
