@@ -12,7 +12,7 @@ Backtracking solver for a tile-placement puzzle:
 From the repo root:
 
 ```bash
-python Tile-Placement/Final_TilePlacement.py --input path/to/problem.txt
+python Tile-Placement/Final_TilePlacement.py --input Tile-Placement/inputs/tilesproblem_1327003789161000.txt
 ```
 
 Optional flags:
